@@ -38,8 +38,6 @@
 
 <img align="right" width="300" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Developer coding"/>
 
-## 👨‍💻 About Me
-
 I'm **Neeradi Bhanuprakash**, a second-year B.Tech student
 in Computer Science and Engineering at Kakatiya Institute
 of Technology and Science, Warangal.
