@@ -40,22 +40,24 @@
 
 ## 👨‍💻 About Me
 
-I'm Neeradi Bhanuprakash, a student at Kakatiya Institute
-of Technology and Science, Warangal, aspiring to become
-an AI Engineer.
+## 👨‍💻 About Me
 
-I'm passionate about artificial intelligence, generative AI
-and building intelligent applications that solve real-world
-problems.
+I'm **Neeradi Bhanuprakash**, a second-year B.Tech student
+in Computer Science and Engineering at Kakatiya Institute
+of Technology and Science, Warangal.
 
-- 🎯 Career Goal: AI Engineer
-- 🎓 Student at KITS Warangal
-- 🤖 Exploring Artificial Intelligence and Machine Learning
+My goal is to become an AI Engineer and develop intelligent
+applications that solve real-world problems.
+
+- 🎓 B.Tech CSE | 2nd Year
+- 🏫 KITS Warangal, Telangana
+- 🎯 Aspiring AI Engineer
 - 🐍 Learning Python and Data Structures
-- 🚀 Building BodhaVaani, a multilingual AI learning assistant
+- 🤖 Exploring Generative AI and Machine Learning
+- 🚀 Building BodhaVaani
 - 🧠 Interested in LLMs, NLP and AI Agents
-- 💡 Learning through projects and hackathons
-- 🤝 Open to internships 
+- 🏆 Participating in hackathons
+- 🤝 Open to internships  
 
 <br clear="right"/>
 
