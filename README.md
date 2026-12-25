@@ -38,20 +38,24 @@
 
 <img align="right" width="300" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Developer coding"/>
 
-I'm **Neeradi Bhanuprakash**, a student at
-**Kakatiya Institute of Technology and Science, Warangal**, with a growing interest in software development and artificial intelligence.
+## 👨‍💻 About Me
 
-I enjoy exploring how technology can solve everyday problems, especially in education and language accessibility.
+I'm Neeradi Bhanuprakash, a student at Kakatiya Institute
+of Technology and Science, Warangal, aspiring to become
+an AI Engineer.
 
+I'm passionate about artificial intelligence, generative AI
+and building intelligent applications that solve real-world
+problems.
+
+- 🎯 Career Goal: AI Engineer
 - 🎓 Student at KITS Warangal
-- 🇮🇳 Warangal, Telangana, India
-- 🚀 Currently building **BodhaVaani**
-- 🧠 Exploring Artificial Intelligence
-- 🐍 Learning Python and application development
-- 🌐 Interested in multilingual AI applications
-- 🏆 Participating in developer hackathons
-- 🤝 Interested in collaborative learning
-- 🎯 Working towards becoming a software developer
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🐍 Learning Python and Data Structures
+- 🚀 Building BodhaVaani, a multilingual AI learning assistant
+- 🧠 Interested in LLMs, NLP and AI Agents
+- 💡 Learning through projects and hackathons
+- 🤝 Open to internships 
 
 <br clear="right"/>
 
