@@ -40,8 +40,6 @@
 
 ## 👨‍💻 About Me
 
-## 👨‍💻 About Me
-
 I'm **Neeradi Bhanuprakash**, a second-year B.Tech student
 in Computer Science and Engineering at Kakatiya Institute
 of Technology and Science, Warangal.
